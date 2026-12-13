@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>noteへ移動します｜ゆきち夫婦</title>
+<style>
+  :root{--bg:#FAF8F4;--ink:#3a3633;--ink-light:#7a736c;--ink-faint:#a29b93;
+    --lav:#8f7fb8;--lav-deep:#6f5fa0;--lav-pale:#efeaf6;--line:#eee7dc;--green:#06C755;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--ink);
+    font-family:"Hiragino Mincho ProN","Yu Mincho",serif;
+    line-height:1.9;letter-spacing:.06em;font-size:16px;}
+  .wrap{max-width:620px;margin:0 auto;padding:0 24px;}
+  header.site{padding:26px 0;border-bottom:1px solid var(--line);text-align:center;}
+  header.site a{color:var(--ink-faint);text-decoration:none;font-size:.76rem;letter-spacing:.18em;}
+  .intro{padding:48px 0 32px;text-align:center;}
+  .intro h1{font-size:1.22rem;font-weight:600;line-height:1.9;margin-bottom:18px;}
+  .intro p{font-size:.88rem;color:var(--ink-light);line-height:1.95;}
+  .gift{background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:18px 20px;margin-bottom:10px;}
+  .gift b{display:block;font-size:.92rem;font-weight:600;color:var(--lav-deep);margin-bottom:4px;}
+  .gift span{font-size:.82rem;color:var(--ink-light);line-height:1.8;}
+  .gift.recipe{border-color:#cfe8d6;background:#f4faf5;}
+  .gift.recipe b{color:#1f8a45;}
+  .cta-area{text-align:center;padding:36px 0 20px;}
+  .cta{display:inline-block;background:var(--green);color:#fff;text-decoration:none;
+    padding:17px 40px;border-radius:999px;font-size:1rem;letter-spacing:.08em;font-weight:600;
+    box-shadow:0 4px 14px rgba(6,199,85,.22);}
+  .cta small{display:block;font-size:.68rem;opacity:.9;letter-spacing:.05em;}
+  .cta-note{font-size:.76rem;color:var(--ink-light);margin-top:14px;line-height:1.9;}
+  .back{display:block;text-align:center;font-size:.82rem;color:var(--lav-deep);
+    text-decoration:none;padding:28px 0;}
+  footer{padding:32px 0 56px;border-top:1px solid var(--line);}
+  footer p{font-size:.7rem;color:var(--ink-faint);line-height:1.9;margin-bottom:10px;}
+  .open{display:inline-block;background:var(--lav-deep);color:#fff;text-decoration:none;
+    padding:16px 36px;border-radius:999px;font-size:.96rem;font-weight:600;}
+  .sub{display:block;font-size:.84rem;color:var(--lav-deep);margin-top:26px;}
+</style>
+</head>
+<body>
+<!-- iPhoneのインスタ内の画面では、noteの記事のアドレス（/◯◯/n/◯◯）を直接押すとnoteアプリへ引き渡されて開けないことがある。
+     そのため、このページから自動で移動する。記事を変えるときは下の2か所の番号（n95fb5f5e296e）を直す。 -->
+<header class="site"><div class="wrap"><a href="index.html">ゆきち夫婦｜クローン病と20年、エレンタールと10年</a></div></header>
+
+<div class="wrap">
+  <section class="intro">
+    <h1>noteの記事へ移動します</h1>
+    <p>数秒たっても変わらないときは、<br>下のボタンを押してください。</p>
+  </section>
+
+  <div class="cta-area">
+    <a class="open" id="open" href="https://note.com/notes/n95fb5f5e296e">noteの記事を開く</a>
+    <a class="sub" href="https://note.com/cd_danna_eiyoshi">それでも開かないときは、noteのプロフィールから →</a>
+  </div>
+
+  <a class="back" href="index.html">← ホームページへ戻る</a>
+</div>
+<script>
+  setTimeout(function(){ location.replace("https://note.com/notes/n95fb5f5e296e"); }, 900);
+</script>
+<!--COUNTER--><script data-goatcounter="https://yukichi-fufu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!--/COUNTER-->
+</body>
+</html>
