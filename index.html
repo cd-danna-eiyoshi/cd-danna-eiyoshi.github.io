@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ゆきち夫婦｜クローン病と20年、エレンタールと10年</title>
 <meta name="description" content="16歳でクローン病を発症して20年以上。入院ゼロの寛解を10年以上続けています。再燃で苦しむ人をひとりでも減らしたくて、僕の経験を書いています。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ゆきち夫婦">
+<meta property="og:title" content="ゆきち夫婦｜クローン病と20年、エレンタールと10年">
+<meta property="og:description" content="16歳でクローン病を発症して20年以上。入院ゼロの寛解を10年以上続けています。僕の経験を書いています。">
+<meta property="og:image" content="https://cd-danna-eiyoshi.github.io/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
     --bg:#FAF8F4; --ink:#3a3633; --ink-light:#7a736c; --ink-faint:#a29b93;
@@ -19,9 +25,24 @@
 
   /* ── ヘッダー（短く。すぐ記事に入る） ── */
   .hero{padding:56px 0 40px;text-align:center;}
+  .hero .photo{display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;
+    margin:0 auto 22px;box-shadow:0 6px 22px rgba(90,70,40,.14);}
   .hero .brand{font-size:.72rem;color:var(--ink-faint);letter-spacing:.32em;margin-bottom:16px;}
   .hero h1{font-size:1.32rem;font-weight:600;line-height:1.9;margin-bottom:16px;}
   .hero p{font-size:.86rem;color:var(--ink-light);line-height:1.9;}
+
+  /* ── 動画（サムネを3つ。押すと動画のページへ） ── */
+  .movies{padding:8px 0 36px;}
+  .movie-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px;}
+  .movie{display:block;text-decoration:none;color:var(--ink);}
+  .movie .thumb{display:block;position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#e9e4da;}
+  .movie .thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+  .movie .thumb::after{content:"▶";position:absolute;left:8px;bottom:8px;width:28px;height:28px;border-radius:50%;
+    background:rgba(255,255,255,.9);color:var(--lav-deep);font-size:.62rem;line-height:28px;text-align:center;
+    padding-left:2px;letter-spacing:0;font-family:sans-serif;}
+  .movie b{display:block;font-size:.78rem;font-weight:600;line-height:1.65;margin-top:8px;}
+  .movie .sec{display:block;font-size:.66rem;color:var(--ink-faint);letter-spacing:.1em;}
+  .more-line{display:block;text-align:right;font-size:.78rem;color:var(--lav);text-decoration:none;margin-top:14px;}
 
   /* ── 記事一覧（このページの主役） ── */
   .journal{padding:8px 0 24px;}
@@ -53,12 +74,15 @@
     padding:18px 0;border-bottom:1px solid var(--line);}
   .row b{font-weight:600;font-size:.92rem;}
   .row span{display:block;font-size:.78rem;color:var(--ink-light);margin-top:4px;line-height:1.8;}
+  .row.ig b{font-size:.88rem;line-height:1.75;display:block;}
+  .row.ig span{font-size:.68rem;color:var(--ink-faint);letter-spacing:.14em;margin-top:6px;}
   /* 公式LINEの行だけ、LINEの緑でそっと目立たせる */
   .row.line-row{background:#eef8f0;border:1px solid #cfe8d6;border-radius:12px;
     padding:16px 16px;margin:12px 0 6px;border-bottom:1px solid #cfe8d6;position:relative;}
   .row.line-row b{color:#1f8a45;}
+  .row.line-row span:not(.arrow){padding-right:28px;}
   .row.line-row .badge{display:inline-block;margin-left:8px;font-size:.66rem;font-weight:600;
-    color:#fff;background:#06C755;border-radius:999px;padding:2px 9px;vertical-align:middle;letter-spacing:.08em;}
+    color:#fff;background:#06C755;border-radius:999px;padding:2px 9px;vertical-align:middle;letter-spacing:.08em;font-style:normal;}
   .row.line-row .arrow{position:absolute;right:16px;top:50%;transform:translateY(-50%);color:#06C755;font-size:1rem;}
 
   footer{padding:40px 0 60px;margin-top:32px;border-top:1px solid var(--line);}
@@ -70,23 +94,41 @@
 <div class="wrap">
 
   <header class="hero">
+    <img class="photo" src="media/hero-elental.jpg" alt="テーブルに置いた、作ったばかりのエレンタールのボトル" width="128" height="128">
     <p class="brand">ゆきち夫婦</p>
     <h1>クローン病と20年。<br>エレンタールと10年。</h1>
-    <p>16歳で発症してから20年以上。入院ゼロの寛解を10年以上続けています。<br>
-       エレンタールを続けているのも、ちょうど同じ10年です。<br>
-       再燃で苦しむ人をひとりでも減らしたくて、ここに書いています。</p>
+    <p>16歳で発症して、20年以上。<br>
+       <b>入院ゼロ、10年以上。</b><br>
+       エレンタールを続けているのも、<br>ちょうど同じ10年です。<br>
+       再燃で苦しむ人をひとりでも減らしたくて、<br>ここに書いています。</p>
   </header>
+
+  <!-- 動画。足すときは videos.html（固定ページ/動画.md）にも同じ動画を入れます -->
+  <section class="movies">
+    <div class="journal-head"><h2>動画</h2><span>MOVIE</span></div>
+    <div class="movie-row">
+      <a class="movie" href="videos.html"><span class="thumb"><img src="media/reel-dandori.jpg" alt="エレンタールのボトルを持つ手" loading="lazy"></span><b>エレンタール、続ける段取り</b><span class="sec">47秒</span></a>
+      <a class="movie" href="videos.html"><span class="thumb"><img src="media/reel-kyujitsu.jpg" alt="朝5時38分の時計" loading="lazy"></span><b>休日の過ごし方</b><span class="sec">38秒</span></a>
+      <a class="movie" href="videos.html"><span class="thumb"><img src="media/reel-hotel.jpg" alt="ホテルの朝食のお皿" loading="lazy"></span><b>ホテルの朝食</b><span class="sec">36秒</span></a>
+    </div>
+    <a class="more-line" href="videos.html">動画をまとめて見る →</a>
+  </section>
 
   <!-- 記事一覧＝このページの主役。build.py が自動で入れます -->
   <main class="journal">
     <div class="journal-head"><h2>書いたもの</h2><span>JOURNAL</span></div>
-    <!--LATEST--><a class="post" href="blog/2026-09-20_受給者証の更新で見落としていたこと.html"><span class="d">2026-09-20</span><h3>1週間入院して、支払いは1万円でした</h3><p>驚いたのは金額ではありません。クローン病ではない病気での入院が、難病の助成の対象として扱われていたことでした。そして、毎年の更新をどう受け止めるか。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-05_休むと誰かの仕事が増える.html"><span class="d">2026-09-05</span><h3>休むと、誰かの仕事が増える</h3><p>制度があっても休めない。その理由と、僕が体調の良い時期にやってきたことの話です。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-05_私だっていろんなものを食べに行きたい.html"><span class="d">2026-09-05</span><h3>「私だって、いろんなものを食べに行きたい」</h3><p>支える側にも、患者本人とは違う大変さがある。妻に言われた一言が、いまも忘れられません。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-04_エレンタールを手放せない理由.html"><span class="d">2026-09-04</span><h3>僕がエレンタールを手放せない理由</h3><p>おいしいから続けているのではありません。続けた10年と、入院がゼロの10年が、ちょうど重なっているからです。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-08-28_一番怖かったのはお金でした.html"><span class="d">2026-08-28</span><h3>一番怖かったのは、お金でした</h3><p>診断された16歳のときではありません。一人暮らしを始めて入院したとき、バイト代が止まって初めて痛感しました。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-08-20_母は毎日1時間かけて来てくれた.html"><span class="d">2026-08-20</span><h3>母は、毎日1時間かけて来てくれた</h3><p>反抗期で無口だった僕は、たぶん関わりづらい患者でした。それでも支えてくれた人たちの話です。</p><span class="go">読む →</span></a><!--/LATEST-->
+    <!--LATEST--><a class="post" href="blog/2026-12-22_1_2日続けて食べすぎない.html"><span class="d">2026-12-22</span><h3>2日続けて食べすぎない、と決めたお正月</h3><p>会食が続いた年末年始の夜に、お腹が張って、救急の病院へ行きました。それからの僕の決まりの話です。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-12-22_2_大腸内視鏡の日にやっていること.html"><span class="d">2026-12-22</span><h3>大腸内視鏡の日に、僕がやっていること</h3><p>前の日の食事、下剤のあとの歯みがき、持っていくもの、待ち時間の過ごし方。僕の場合の1日です。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-12-22_3_不調が雪だるまになる前に.html"><span class="d">2026-12-22</span><h3>不調が、雪だるまになる前に</h3><p>体調が悪いときほど、がっつり食べたくなる。昔の僕は、それでどんどん悪くなっていました。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-20_受給者証の更新で見落としていたこと.html"><span class="d">2026-09-20</span><h3>1週間入院して、支払いは1万円でした</h3><p>驚いたのは金額ではありません。クローン病ではない病気での入院が、難病の助成の対象として扱われていたことでした。そして、毎年の更新をどう受け止めるか。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-05_休むと誰かの仕事が増える.html"><span class="d">2026-09-05</span><h3>休むと、誰かの仕事が増える</h3><p>制度があっても休めない。その理由と、僕が体調の良い時期にやってきたことの話です。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-05_私だっていろんなものを食べに行きたい.html"><span class="d">2026-09-05</span><h3>「私だって、いろんなものを食べに行きたい」</h3><p>支える側にも、患者本人とは違う大変さがある。妻に言われた一言が、いまも忘れられません。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-09-04_エレンタールを手放せない理由.html"><span class="d">2026-09-04</span><h3>僕がエレンタールを手放せない理由</h3><p>おいしいから続けているのではありません。続けた10年と、入院がゼロの10年が、ちょうど重なっているからです。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-08-28_一番怖かったのはお金でした.html"><span class="d">2026-08-28</span><h3>一番怖かったのは、お金でした</h3><p>診断された16歳のときではありません。一人暮らしを始めて入院したとき、バイト代が止まって初めて痛感しました。</p><span class="go">読む →</span></a><a class="post" href="blog/2026-08-20_母は毎日1時間かけて来てくれた.html"><span class="d">2026-08-20</span><h3>母は、毎日1時間かけて来てくれた</h3><p>反抗期で無口だった僕は、たぶん関わりづらい患者でした。それでも支えてくれた人たちの話です。</p><span class="go">読む →</span></a><!--/LATEST-->
   </main>
 
-  <section class="others" id="matome">
-    <h2>まとめておいたもの</h2>
-    <a class="row" href="videos.html"><b>エレンタールのライフハック</b><span>作り方・飲み方の工夫を、短い動画で</span></a>
-    <a class="row" href="papers.html"><b>文献メモ</b><span>クローン病の研究を、わかる言葉にして</span></a>
+  <!-- Instagramのさいきんの話。入れかえるときは、題と日付と /p/のあとの記号を直します -->
+  <section class="others" id="saikin">
+    <h2>Instagramに書いた、さいきんの話</h2>
+    <a class="row ig" href="https://www.instagram.com/p/DhKzQW3mLOE/"><b>クローン病の人、冬の悪循環、ないですか？</b><span>2026-12-20</span></a>
+    <a class="row ig" href="https://www.instagram.com/p/DhIOcyXmHi8/"><b>クローン病の人、口内炎、できていませんか？</b><span>2026-12-19</span></a>
+    <a class="row ig" href="https://www.instagram.com/p/DhFpk_DGD-3/"><b>クローン病の僕が、今年いちばんうれしかったこと</b><span>2026-12-18</span></a>
+    <a class="row ig" href="https://www.instagram.com/p/Dg97y9sGFq9/"><b>クローン病の僕、お正月のお餅は2〜3個食べます</b><span>2026-12-15</span></a>
+    <a class="row ig" href="https://www.instagram.com/p/Df4hTl3DyE_/"><b>クローン病の僕が、お昼に食べている、妻のお弁当</b><span>2026-11-18</span></a>
+    <a class="row ig" href="https://www.instagram.com/p/DfhVexPH64G/"><b>はじめての方へ。栄養剤が飲めなかった僕が、10年以上、食前に飲み続けている話</b><span>2026-11-09</span></a>
   </section>
 
   <section class="profile">
@@ -98,8 +140,8 @@
 
   <section class="others">
     <h2>そのほかの場所</h2>
-    <a class="row" href="https://www.instagram.com/cd_danna_eiyoshi"><b>Instagram</b><span>毎日の食卓と、短いエッセイ</span></a>
-    <a class="row" href="https://www.tiktok.com/@cd_danna_eiyoshi"><b>TikTok</b><span>日常の切り取りと、笑える話</span></a>
+    <a class="row" href="https://www.instagram.com/cd_danna_eiyoshi"><b>Instagram</b><span>クローン病と暮らす日々の、短い話と動画</span></a>
+    <a class="row" href="https://www.tiktok.com/@cd_danna_eiyoshi"><b>TikTok</b><span>クローン病と暮らす1日を、短い動画で</span></a>
     <a class="row" href="https://www.threads.com/@cd_danna_eiyoshi"><b>Threads</b><span>その日に思ったこと</span></a>
     <a class="row line-row" href="line.html"><b>公式LINE</b><em class="badge">無料配布中</em><span>お守りがわりの6つと、わが家の定食カード8つを、無料で配っています</span><span class="arrow">→</span></a>
     <a class="row" href="note.html"><b>note</b><span>20年ぶんの記録をまとめたもの</span></a>
